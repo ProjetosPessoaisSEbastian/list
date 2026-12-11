@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T04:13:47Z",
+  "updated_at": "2026-12-11T05:20:17Z",
   "source": "https://www.redecanais.bi/canais-de-tv/",
   "channels": [
     {
@@ -9,7 +9,7 @@
       "name": "Assistindo Globo SP",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-globosp.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rede-globo-sp-online-24-horas-ao-vivo_5c0180d66.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974601/YUTtf_PdNzkp0mvs6Il-Qw/globo-sp/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-002",
@@ -17,7 +17,7 @@
       "name": "Assistindo Globo RJ",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-globorj.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rede-globo-rj-online-24-horas-ao-vivo_89f2ea726.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974602/SuPZI7067e7yFb92Z56C6Q/globo-rj/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-003",
@@ -25,7 +25,7 @@
       "name": "Assistindo HBO",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-hbo.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-hbo-online-24-horas-ao-vivo_d1160d077.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974604/0zHOoubYlqVI_OoGnFaaGg/hbo/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-004",
@@ -33,7 +33,7 @@
       "name": "Assistindo HBO 2",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-hbo2.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-hbo-2-online-24-horas-ao-vivo_8c78a7e25.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974605/y7L1ed0bNuP1yddFDQ04NA/hbo-2/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-005",
@@ -41,7 +41,7 @@
       "name": "Assistindo HBO Family",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-hbofamily.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-hbo-family-online-24-horas-ao-vivo_b5ced4611.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974606/I9xROYwiIfNG3kORuCkI5g/hbo-family/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-006",
@@ -49,7 +49,7 @@
       "name": "Assistindo HBO Mundi",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-hbomundi.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-hbo-mundi-online-24-horas-ao-vivo_b5817d64b.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974607/KLPN8uMkgJsD1gqlFZXnng/hbo-mundi/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-007",
@@ -57,7 +57,7 @@
       "name": "Assistindo HBO POP",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-hbopop.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-hbo-pop-online-24-horas-ao-vivo_e449af1b8.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974609/Dy7ED7xk9tZlZAnkonq0Pg/hbo-pop/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-008",
@@ -65,7 +65,7 @@
       "name": "Assistindo HBO Signature",
       "logo": "https://redeflixapi.my/assets/channel-logos/b74aa5a940dc7db88c0201e5.webp",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-hbo-signature-online-24-horas-ao-vivo_421493b85.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974610/PqC4GvAr69OKQjL0fwB2Zw/hbo-signature/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-009",
@@ -73,7 +73,7 @@
       "name": "Assistindo HBO Plus",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-hboplus.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-hbo-plus-online-24-horas-ao-vivo_59818fb97.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974611/0PqIFOOJwPinZA0lAD5OtQ/hbo-100062/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-010",
@@ -81,7 +81,7 @@
       "name": "Assistindo Warnerchannel",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-warnerchannel.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-warner-tv-online-24-horas-ao-vivo_e34c8c7fa.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974613/pul_YSFPQTNFGWzM81ZzWg/warner-tv/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-011",
@@ -89,7 +89,7 @@
       "name": "Assistindo AE",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-ae.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-aie-online-24-horas-ao-vivo_01a411925.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974614/amfIIMwrsyeyG-8OJhoBPw/aee/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-012",
@@ -97,7 +97,7 @@
       "name": "Assistindo AMC",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-amc.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-amc-online-24-horas-ao-vivo_ae665c0f7.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974615/stLmNLPQ2mhxAKR05jG0FA/amc/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-013",
@@ -105,7 +105,7 @@
       "name": "Assistindo AXN",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-axn.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-axn-online-24-horas-ao-vivo_4f481d7ca.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974616/XdOfWHVuyaS-uwgFcDxanw/axn/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-014",
@@ -113,7 +113,7 @@
       "name": "Assistindo Adult Swim",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-adultswim.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-adult-swim-online-24-horas-ao-vivo_bf145b628.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974618/Hk37ZP3W4Q9GhT9v-qxQyw/adult-swin/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-015",
@@ -121,7 +121,7 @@
       "name": "Assistindo Animal Planet",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-animalplanet.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-animal-planet-online-24-horas-ao-vivo_b008d98bf.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974619/_8eJhw8lyPGGXHsIIRg38w/animal-planet/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-016",
@@ -129,7 +129,7 @@
       "name": "Assistindo Aparecida",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-aparecida.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-aparecida-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974620/jra7NwdxVVXa8GnrQb747g/tv-aparecida/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-017",
@@ -137,7 +137,7 @@
       "name": "Assistindo Band News",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-bandnews.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-band-news-online-24-horas-ao-vivo_55979e4a0.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974621/Va0-MKiV0TTrirO4bnh-Tg/band-news/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-018",
@@ -145,7 +145,7 @@
       "name": "Assistindo Band RJ",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-bandrj.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rede-bandeirantes-band-online-24-horas-ao-vivo_db41bec29.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974623/4q0QOUR_di5fQBxWsUZhmQ/band-rj/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-019",
@@ -153,7 +153,7 @@
       "name": "Assistindo Band SP",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-bandsp.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-bandsp-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974624/e-NgHbvFIUnolOp0X25aCg/band-sp/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-020",
@@ -161,7 +161,7 @@
       "name": "Assistindo Band Sports",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-bandsports.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-band-sports-online-24-horas-ao-vivo_e192145ad.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974626/T3sITNLeqw6FAi7CEf-tMw/band-sports/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-021",
@@ -169,7 +169,7 @@
       "name": "Assistindo CNN Brasil",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-cnnbrasil.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-cnn-brasil-online-24-horas-ao-vivo_caf871eac.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974627/uG3Fi6POldKVBVFspqlOXA/cnn-brasil/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-022",
@@ -177,7 +177,7 @@
       "name": "Assistindo Canção Nova",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-cancaonova.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-cancao-nova-online-24-horas-ao-vivo_8a9b18740.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974628/6ziy17dcpPHgGSen1mmW2g/cancao-nova/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-023",
@@ -185,7 +185,7 @@
       "name": "Assistindo Cartoon Network",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-cartoonnetwork.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-cartoon-network-online-24-horas-ao-vivo_ec48ab159.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974629/0nQQv-FZMsMc8FSMUmJGJQ/cartoon-network/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-024",
@@ -193,7 +193,7 @@
       "name": "Assistindo Cartoonito",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-cartoonito.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-cartoonito-online-24-horas-ao-vivo_c7da9d8f9.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974631/FJ7bhDrWtSYlXj57Y2rong/cartoonito/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-025",
@@ -201,7 +201,7 @@
       "name": "Assistindo CazeTV 1",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-caze1.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-caze1-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974632/4IDfCy4S_giAzWo3waxogQ/caze-tv/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-026",
@@ -209,7 +209,7 @@
       "name": "Assistindo Cinemax",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-cinemax.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-cinemax-online-24-horas-ao-vivo_7a8a40375.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974633/V_9S1Nf07N5B8nZVPK0Y8g/cinemax/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-027",
@@ -217,7 +217,7 @@
       "name": "Assistindo Cultura",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-cultura.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-cultura-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974634/82hr5XGultVxo__4Y7Isaw/tv-cultura/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-028",
@@ -225,7 +225,7 @@
       "name": "Assistindo Discovery Channel",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-discoverychannel.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-discovery-channel-online-24-horas-ao-vivo_972be3466.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974636/BmHcje7UoRkW-OZYyFu9_w/discovery-channel/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-029",
@@ -233,7 +233,7 @@
       "name": "Assistindo Discovery H&H",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-discoveryhh.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-discoveryhh-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974637/w2mlcEm6sp06JI24qaS9Zg/discovery-h-h/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-030",
@@ -241,7 +241,7 @@
       "name": "Assistindo Discovery ID",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-discoveryid.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-investigacao-discovery-online-24-horas-ao-vivo_03cb32c14.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974638/T9rxX0oFSyYqKRcEVPvTzA/discovery-id/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-031",
@@ -249,7 +249,7 @@
       "name": "Assistindo Discovery Kids",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-discoverykids.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-discovery-kids-online-24-horas-ao-vivo_8adae7f39.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974639/d_0eVrK6zzmgxqs59ery6g/discovery-kids/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-032",
@@ -257,7 +257,7 @@
       "name": "Assistindo Discovery Science",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-discoveryscience.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-discovery-science-online-24-horas-ao-vivo_2f369e9c3.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974640/veKp-CYNa2BZLqPxbz9FYg/discovery-science/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-033",
@@ -265,7 +265,7 @@
       "name": "Assistindo Discovery Theater",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-discoverytheather.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-discovery-theater-online-24-horas-ao-vivo_27d095fb2.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974642/Zfglkf1Ytvk4Yy289uLZGw/discovery-theater/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-034",
@@ -273,7 +273,7 @@
       "name": "Assistindo Discovery Turbo",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-discoveryturbo.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-discovery-turbo-online-24-horas-ao-vivo_2207524bf.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974643/XAUvLqG_DsNUT9gGOr7G1g/discovery-turbo/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-035",
@@ -281,7 +281,7 @@
       "name": "Assistindo Discovery World",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-discoveryworld.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-discovery-world-online-24-horas-ao-vivo_1ee56aa96.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974644/S5wE2PkQoFTzVO0HzGjeQA/discovery-world/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-036",
@@ -289,7 +289,7 @@
       "name": "Assistindo Espn 4",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-espn4.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-espn-4-online-24-horas-ao-vivo_a15119895.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974645/p9sqbCRM0kLfnHx1QVpMFA/espn-4/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-037",
@@ -297,7 +297,7 @@
       "name": "Assistindo Espn 5",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-espn5.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-espn-5-online-24-horas-ao-vivo_87c31485b.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974647/wUxdoF5Y8mI7eF5KUeH9Nw/espn-5/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-038",
@@ -305,7 +305,7 @@
       "name": "Assistindo Espn 6",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-espn6.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-espn-6-online-24-horas-ao-vivo_83369ce8c.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974648/x3YIAP08IpFN_gmaG7OqWA/espn-6/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-039",
@@ -313,7 +313,7 @@
       "name": "Assistindo Food Network",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-foodnetwork.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-food-network-online-24-horas-ao-vivo_a4dd21796.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974649/CaUvZbc-5tH0TDHXtz5rCQ/food-network/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-040",
@@ -321,7 +321,7 @@
       "name": "Assistindo HGTV",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-hgtv.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-hgtv-online-24-horas-ao-vivo_e55342e3c.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974650/W0qauheWyPPudDsraSuR-A/hgtv/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-041",
@@ -329,7 +329,7 @@
       "name": "Assistindo History",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-history.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-history-channel-online-24-horas-ao-vivo_7e9b58d73.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974652/gsHnJnMv38BNLOKtt2aE6g/history-1/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-042",
@@ -337,7 +337,7 @@
       "name": "Assistindo History 2",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-history2.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-history-2-h2-online-24-horas-ao-vivo_bdb310811.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974653/SsgTDgGrq_zHJ5UabfERwA/history-2/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-043",
@@ -345,7 +345,7 @@
       "name": "Assistindo Premiere 1",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-premiere.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-premiere-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974654/NsD1jSzbqi0ma6gyZkZ7pA/premiere-1/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-044",
@@ -353,7 +353,7 @@
       "name": "Assistindo Premiere 2",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-premiere2.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-premiere-2-online-24-horas-ao-vivo-1_9f269bd30.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974655/J8hSM125V9kS3Mdr6IDqng/premiere-2/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-045",
@@ -361,7 +361,7 @@
       "name": "Assistindo Premiere 3",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-premiere3.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-premiere-3-online-24-horas-ao-vivo_0deb4691a.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974657/sJeT3Dyu_3puWn4FPUG9LQ/premiere-3/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-046",
@@ -369,7 +369,7 @@
       "name": "Assistindo Premiere 4",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-premiere4.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-premiere-4-online-24-horas-ao-vivo_b9997a0f8.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974658/zsO5fv6DEoL7HLqoJDed8Q/premiere-4/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-047",
@@ -377,7 +377,7 @@
       "name": "Assistindo Premiere 5",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-premiere5.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-premiere-5-online-24-horas-ao-vivo-1_574314f2b.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974659/WAIeSs2sVjK1HSNUllUySw/premiere-5/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-048",
@@ -385,7 +385,7 @@
       "name": "Assistindo Record RJ",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-recordrj.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-record-tv-online-24-horas-ao-vivo_c22659597.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974660/ug1bAlt7WS9_aI6EYhhM6A/record-rj/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-049",
@@ -393,7 +393,7 @@
       "name": "Assistindo Record SP",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-recordsp.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-recordsp-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974661/Yn-_tVsrMNl0hCgSolUoBg/record-sp/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-050",
@@ -401,7 +401,7 @@
       "name": "Assistindo Record GO",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-recordgo.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-recordgo-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974663/di9EEDKqYhoQtKgQvJZl0w/recordtv-goias/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-051",
@@ -409,7 +409,7 @@
       "name": "Assistindo SBT RJ",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-sbtrj.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-sbtrj-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974664/FIGOGQhA34DKmoBoi1cLug/sbt-rj/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-052",
@@ -417,7 +417,7 @@
       "name": "Assistindo Sony Channel",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-sonychannel.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-canal-sony-online-24-horas-ao-vivo_f9da253fe.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974665/Ts-HaaqJ9OtfgD46EsBKFw/canal-sony/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-053",
@@ -425,7 +425,7 @@
       "name": "Assistindo Space",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-space.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-space-online-24-horas-ao-vivo_568e0b475.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974666/dTAZmleqmIkEaw6Zt-uk4g/space/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-054",
@@ -433,7 +433,7 @@
       "name": "Assistindo TCM",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-tcm.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-tcm-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974668/sNVfeY5TFEC9bMEkXD-2BQ/tcm/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-055",
@@ -441,7 +441,7 @@
       "name": "Assistindo TLC",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-tlc.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-tlc-online-24-horas-ao-vivo_64589fa18.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974669/kL-NWZXw5QgpqW1vsKT96g/tlc/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-056",
@@ -449,7 +449,7 @@
       "name": "Assistindo TNT",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-tnt.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-tnt-online-24-horas-ao-vivo_93b3cd376.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974671/h4kcP4uxDU2a2FS1Li8azw/tnt/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-057",
@@ -457,7 +457,7 @@
       "name": "Assistindo TNT Novelas",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-tntnovelas.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-tntnovelas-online-24-horas-ao-vivo_60f25a2ad.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974672/Wb0Tshnr3O9p5z4LVKHbTQ/tnt-novelas/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-058",
@@ -465,7 +465,7 @@
       "name": "Assistindo TNT Series",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-tntseries.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-tnt-series-online-24-horas-ao-vivo_338620d63.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974673/aLhC8VhnExbBI8guOynInQ/tnt-series/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-059",
@@ -473,7 +473,7 @@
       "name": "Assistindo TV Pai Eterno",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-tvpaieterno.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-tvpaieterno-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974674/hn77NpMA2sEZ7VceSL7EDA/tv-pai-eterno/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-060",
@@ -481,7 +481,7 @@
       "name": "Assistindo XSports",
       "logo": "https://www.redecanais.bi/canais-de-tv/assets/imgs-videos/Canais/etv-xsports.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-xsports-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974676/tBbeWo2YEowwzEwZpzps5A/xsports/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-061",
@@ -489,7 +489,7 @@
       "name": "Assistindo Agro Canal",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvLNHpFs7a5h4xaYyjbk7Kp3EIHYRIdrKMMFyiTkVeeg&s=10",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_agro_canal-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974677/jWYEIJh3GWk6eDgXhdMlrQ/agro-canal/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-062",
@@ -497,7 +497,7 @@
       "name": "Assistindo AGRO MAIS",
       "logo": "https://redeflixapi.my/assets/channel-logos/9b5f2ebd156217aeffb5c27f.png",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_agro_mais-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974678/qk9DydVvJpm0AuOZevZeCQ/agro-mais/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-063",
@@ -505,7 +505,7 @@
       "name": "Assistindo ARTE1",
       "logo": "https://redeflixapi.my/assets/channel-logos/ef6c8de078687e6912ffbac3.png",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-arte-1-online-24-horas-ao-vivo_ee863a030.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974680/HHZiS8E6Xm0ioAP7YiZx4Q/arte1/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-064",
@@ -513,7 +513,7 @@
       "name": "Assistindo Canal do Boi",
       "logo": "https://redeflixapi.my/assets/channel-logos/83e9f7d9c5225f03f96c1c2e.png",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_canal_do_boi-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974681/rZytBzGXc05oDaozqojRVQ/canal-do-boi/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-065",
@@ -521,7 +521,7 @@
       "name": "Assistindo Canal Goat",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc9t4nMpMk9NTU4rzV1FY-6ok1LDaRz6xtNpFYv9wD6FY2fE3ZeIBuJu8&s=10",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_canal_goat-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974683/7NWPCyS0kOdvpKhji_dMiw/canal-goat/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-066",
@@ -529,7 +529,7 @@
       "name": "Assistindo Chef TV",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/1/1c/LOGOCHEFTV.jpg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_chef_tv-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974684/O_dLZE4wimyQ3UM-IsMJZw/chef-tv/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-067",
@@ -537,7 +537,7 @@
       "name": "Assistindo Clubinho",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQagFqLN8UH9mqY3Mj1lVwwz9iqGM6GBleabP4BDjnQKA&s=10",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_clubinho-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974686/oWNG2aHTIqqNhcII5wGo_A/clubinho/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-068",
@@ -545,7 +545,7 @@
       "name": "Assistindo CNBC",
       "logo": "https://www.portaldosjornalistas.com.br/wp-content/uploads/2024/09/CNBC-logo.webp",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_cnbc-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974687/9BnI6xBqOjzMN1-EvyfXZA/cnbc/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-069",
@@ -553,7 +553,7 @@
       "name": "Assistindo Comedy Central",
       "logo": "https://images.paramount.tech/uri/mgid:arc:imageassetref:ws.cc.com:a485562e-3041-480b-829f-e8b193917996?format=jpg&width=1200&height=630&crop=true",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-comedy-central-online-24-horas-ao-vivo_457ae2ac8.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974688/Mj53yUbYT9dmEa5LVEXG8g/comedy-central/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-070",
@@ -561,7 +561,7 @@
       "name": "Assistindo Desimpedidos",
       "logo": "https://d106p58duwuiz5.cloudfront.net/agency/5c5a84ed18ff4c88630309eb522a8af2.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_desimpedidos-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974690/_3GHS0v6Ruh5CQJbM4bGAw/desimpedidos/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-071",
@@ -569,7 +569,7 @@
       "name": "Assistindo DreamWorks",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtMwiTNXVgc-RQdViy5kB7K6oZPKwVhMVWM55o0vzFmamjCVoV8bn4HLxv&s=10",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_dreamworks-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974691/t96ksymRlrdPcV2TnpS-uA/dreamworks/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-072",
@@ -577,7 +577,7 @@
       "name": "Assistindo DUM DUM",
       "logo": "https://mondrian.claro.com.br/channels/default/dum-dum.svg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_dum_dum-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974692/EYAXHY01OKWNJMIeNF_Zpg/dum-dum/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-073",
@@ -585,7 +585,7 @@
       "name": "Assistindo EuroNews",
       "logo": "https://yt3.googleusercontent.com/mzF9dxkU1hpd_zUYk626Cz_GzyzMUjFjhbVauEiKazpyuOtOx8gRhiiLWpsdeVaD2TTFOBE=s900-c-k-c0x00ffffff-no-rj",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_euronews-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974694/hP2UIAGNt7rahzrnfQxjmw/euronews/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-074",
@@ -593,7 +593,7 @@
       "name": "Assistindo Fashion TV",
       "logo": "https://redeflixapi.my/assets/channel-logos/ed01f97f023fa91e23643693.png",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_fashion_tv-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974695/1ycAs2VlVxdLCD9cNkh93A/fashion-tv/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-075",
@@ -601,7 +601,7 @@
       "name": "Assistindo Film&Arts",
       "logo": "https://redeflixapi.my/assets/channel-logos/b5eff74caf0d15cf58016de2.png",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_film_arts-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974696/rGUZDJqb1YPtafPuPFxF3g/film-arts/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-076",
@@ -609,7 +609,7 @@
       "name": "Assistindo FishTV",
       "logo": "https://redeflixapi.my/assets/channel-logos/d759398cea07865104c5ca83.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-fish-tv-online-24-horas-ao-vivo_fe50959cd.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974698/db7J3ERYcbTqffKFwoZaIw/fishtv/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-077",
@@ -617,7 +617,7 @@
       "name": "Assistindo GeTV",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOfL2lxmbQxEUiEmin-SzbiiwRPFfyRVWbvirhsSbQ6A&s=10",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_getv-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974699/2fWItJ_HlS7G1UtSJpv2Vw/getv/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-078",
@@ -625,7 +625,7 @@
       "name": "Assistindo Hallo Anime",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE7ADMIKcoWq4aOfpDE2I_NGVWNksEjU8Vwx8eRJKtrg&s=10",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_hallo_anime-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974700/Xe0Sq2Qs6v70PjYRl3lucg/hallo-anime/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-079",
@@ -633,7 +633,7 @@
       "name": "Assistindo Hallo Classic",
       "logo": "https://www.rlnetpoa.com.br/images/canais/Hallo!%20Classic.png",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_hallo_classic-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974701/C3Je2_mvw0ivAh57lOFOrg/hallo-classic/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-080",
@@ -641,7 +641,7 @@
       "name": "Assistindo Hallo Doc",
       "logo": "https://www.rlnetpoa.com.br/images/canais/Hallo!%20Doc.png",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_hallo_doc-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974702/hoY5uDMjsabKbXu2LJU69A/hallo-doc/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-081",
@@ -649,7 +649,7 @@
       "name": "Assistindo Hallo Movies",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1UPbYPBw3D5eCwMYU_vWopUFh2WpngPheKCiUFnTqqg&s",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_hallo_movies-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974704/BF4tU3aAcmHkHShVP6LcDQ/hallo-movies/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-082",
@@ -657,7 +657,7 @@
       "name": "Assistindo Hallo Series",
       "logo": "https://www.rlnetpoa.com.br/images/canais/Hallo!%20S%C3%A9ries.png",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_hallo_series-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974705/aDtyfB3fd8irMKbIyuP_Vg/hallo-series/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-083",
@@ -665,7 +665,7 @@
       "name": "Assistindo HTO Filmes",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoXfowZl0BZdJ_NX8DB2teKYv7qj2596G1pLKFOoAYqA&s=10",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_hto_filmes-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974706/61jGj6P9W4CyeQ47XdoUQg/hto-filmes/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-084",
@@ -673,7 +673,7 @@
       "name": "Assistindo HTO GANG",
       "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEittgn5BhpUTEbFyROFNR0ROqkq_D_5FBdwCGMJiaVN13J9BfQXYw_5x0YB8PXjWWnA4f1Hso_4kw1pO9tSmC71DyPSpMJt7hc56pu6oadqjBq-SKZAZCKBoMLSIntA86AKgl1mYD9wtnU-eYyrPaQMNkuNv4XwlZbhw87ashQJFzRYf76L3cLUbI0GUp8/s1536/1000798992.png",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_hto_gang-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974708/y_6RItu_31io2lEGzaNh-g/hto-gang/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-085",
@@ -681,7 +681,7 @@
       "name": "Assistindo HTO Kids",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQePfGzDJECvO-VuqtuMBeRvafW9lZRLeh3-Mj4BaMhKw&s=10",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_hto_kids-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974709/k-0FIXDr8ILbX-KDaIiFqA/hto-kids/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-086",
@@ -689,7 +689,7 @@
       "name": "Assistindo HTO MILF",
       "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheYEFITAKMV39EkzcHdu3QDANq-sK6gtMHo_-YK_gOQegzRiQByI7m-UznLkcW_dbCm644X5gFtCpVCRmksKAJjLuxwtK2rofHih7XruV2-GtjybZNvT-UEfV8dQmLBupfUx17vpauVtXzUXHQBk0ilNo-gRYg4imCZemOP3_NLKwYhWYCyAP3DNFfpHU/s1536/1000798993.png",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_hto_milf-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974710/TnAmrrIJ0ooICrSvXAjjyQ/hto-milf/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-087",
@@ -697,7 +697,7 @@
       "name": "Assistindo HTO Nitro",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu4e_H-hP6gY3105aLjFnUINb9DmKqOv2P5buensfy4g&s=10",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_hto_nitro-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974711/kYnJUobVm9cHgYCg18bG8w/hto-nitro/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-088",
@@ -705,7 +705,7 @@
       "name": "Assistindo JP News",
       "logo": "https://redeflixapi.my/assets/channel-logos/1ea05d6a946f6feb6d3eada3.png",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_jp_news-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974713/A6Ot9izdfbFOTztcL7QnNg/jp-news/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-089",
@@ -713,7 +713,7 @@
       "name": "Assistindo Kuriakos Cine",
       "logo": "https://televisao.tv/images/kuriakos-cine.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_kuriakos_cine-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974714/96S3L23kgxxRhkL2tH0Q-w/kuriakos-cine/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-090",
@@ -721,7 +721,7 @@
       "name": "Assistindo Kuriakos Kids",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXPSxHBF4GIT7akZewW9BmVqUC1eMFZzU2c0ixXQdRrg&s=10",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_kuriakos_kids-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974715/6YEA7gIP1Rj-bUawLPIoQg/kuriakos-kids/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-091",
@@ -729,7 +729,7 @@
       "name": "Assistindo Kuriakos TV",
       "logo": "https://i.ytimg.com/vi/faYHxPA11R0/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLBGTWirpODAQcqc5AmbOlEzdY9PeQ",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_kuriakos_tv-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974717/_idqYviUIk-rnK-MbUsrcw/kuriakos-tv/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-092",
@@ -737,7 +737,7 @@
       "name": "Assistindo Leo & Lully TV",
       "logo": "https://yt3.googleusercontent.com/ytc/AIdro_mNFNHKsUigLPQnS8S2soUnUSTBLCMpm0WD89iDmER7=s900-c-k-c0x00ffffff-no-rj",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_leo_e_lully_tv-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974718/ORbsZ-YoR4a48kLg4YCA9A/leo-e-lully-tv/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-093",
@@ -745,7 +745,7 @@
       "name": "Assistindo Lifetime",
       "logo": "https://redeflixapi.my/assets/channel-logos/453349ef8112b9a69fa47d67.png",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-lifetime-online-24-horas-ao-vivo_2716fa8f9.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974719/0f9_AKQoxdETkquH0ybu7A/lifetime/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-094",
@@ -753,7 +753,7 @@
       "name": "Assistindo NSports",
       "logo": "https://redeflixapi.my/assets/channel-logos/c48993cc2dc4623a3c626d25.png",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_nsports-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974720/jDOTyAl-fveZa7B88G45Aw/nsports/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-095",
@@ -761,7 +761,7 @@
       "name": "Assistindo Record News",
       "logo": "https://redeflixapi.my/assets/channel-logos/d1fcf63dff0cecc63efe12a8.png",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-record-news-online-24-horas-ao-vivo_4bf4f4304.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974722/WKvmj_hHb6vazYKPm-E7AQ/record-news/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-096",
@@ -769,135 +769,143 @@
       "name": "Assistindo Rede Brasil",
       "logo": "https://redeflixapi.my/assets/channel-logos/d287137a6a6ed214026f2c94.png",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_rede_brasil-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974723/kt2OpLNbcKQN61vY2nWT-Q/rede-brasil/live.m3u8"
+      "src": null
     },
     {
       "id": "channel-097",
       "number": "097",
-      "name": "Assistindo Rede Super",
-      "logo": "https://redeflixapi.my/assets/channel-logos/bda64bc1227dd6cdeda8769f.png",
-      "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_rede_super-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974724/Pd96zITaUV91BTtF1cdn7Q/rede-super/live.m3u8"
+      "name": "Assistindo Rede Gospel",
+      "logo": "https://redeflixapi.my/assets/channel-logos/8b020dbfc63fea4025b08c13.png",
+      "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_rede_gospel-ao-vivo.html",
+      "src": null
     },
     {
       "id": "channel-098",
       "number": "098",
-      "name": "Assistindo RedeTV Paraná",
-      "logo": "https://yt3.googleusercontent.com/CTFU2P7tW43punwV3olirWyw_I5tKS1YzMe6JfeBmWw09ipCy_6GW2uE9EjX8T63pgLIsiJdBpA=s900-c-k-c0x00ffffff-no-rj",
-      "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_redetv_parana-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974725/4JX0cQu35QMvuFbOL02-_g/redetv-parana/live.m3u8"
+      "name": "Assistindo Rede Super",
+      "logo": "https://redeflixapi.my/assets/channel-logos/bda64bc1227dd6cdeda8769f.png",
+      "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_rede_super-ao-vivo.html",
+      "src": null
     },
     {
       "id": "channel-099",
       "number": "099",
-      "name": "Assistindo RedeTV+",
+      "name": "Assistindo RedeTV Paraná",
       "logo": "https://yt3.googleusercontent.com/CTFU2P7tW43punwV3olirWyw_I5tKS1YzMe6JfeBmWw09ipCy_6GW2uE9EjX8T63pgLIsiJdBpA=s900-c-k-c0x00ffffff-no-rj",
-      "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-redetv-online-24-horas-ao-vivo_778e6ebb8.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974727/UFYhmXNMErVa5R5gLfQCyA/redetv-plus/live.m3u8"
+      "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_redetv_parana-ao-vivo.html",
+      "src": null
     },
     {
       "id": "channel-100",
       "number": "100",
-      "name": "Assistindo Sabor & Arte",
-      "logo": "https://redeflixapi.my/assets/channel-logos/ad1ee50757c17d3389c969e3.png",
-      "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_sabor_arte-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974728/C92jCN8tnKUoLTX7SuDKNg/sabor-arte/live.m3u8"
+      "name": "Assistindo RedeTV+",
+      "logo": "https://yt3.googleusercontent.com/CTFU2P7tW43punwV3olirWyw_I5tKS1YzMe6JfeBmWw09ipCy_6GW2uE9EjX8T63pgLIsiJdBpA=s900-c-k-c0x00ffffff-no-rj",
+      "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-redetv-online-24-horas-ao-vivo_778e6ebb8.html",
+      "src": null
     },
     {
       "id": "channel-101",
       "number": "101",
-      "name": "Assistindo SBT (TV Aratu)",
-      "logo": "https://mir-s3-cdn-cf.behance.net/projects/404/69087893659951.Y3JvcCw5ODEsNzY4LDE5Niww.jpg",
-      "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_sbt_tv_aratu-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974729/SDHcjW-4UQS1zaVMSlCbsA/sbt-tv-aratu/live.m3u8"
+      "name": "Assistindo Sabor & Arte",
+      "logo": "https://redeflixapi.my/assets/channel-logos/ad1ee50757c17d3389c969e3.png",
+      "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_sabor_arte-ao-vivo.html",
+      "src": null
     },
     {
       "id": "channel-102",
       "number": "102",
-      "name": "Assistindo Sex Privê",
-      "logo": "https://www.claro.com.br/files/104379/1200x800/420d5431ef/og-assistir-sexprive-canal-porno.png",
-      "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_sex_prive-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974730/_roCB8XLah-hZ58tmzXOBg/sex-prive/live.m3u8"
+      "name": "Assistindo SBT (TV Aratu)",
+      "logo": "https://mir-s3-cdn-cf.behance.net/projects/404/69087893659951.Y3JvcCw5ODEsNzY4LDE5Niww.jpg",
+      "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_sbt_tv_aratu-ao-vivo.html",
+      "src": null
     },
     {
       "id": "channel-103",
       "number": "103",
-      "name": "Assistindo SexPlay",
-      "logo": "https://www.claro.com.br/files/104379/262x209/10f1714686/img-card-360-sexy-play-logo.jpg?sq=75",
-      "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_sexplay-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974732/ixILoN_Kg-NTFc5rzqPHlw/sexplay/live.m3u8"
+      "name": "Assistindo Sex Privê",
+      "logo": "https://www.claro.com.br/files/104379/1200x800/420d5431ef/og-assistir-sexprive-canal-porno.png",
+      "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_sex_prive-ao-vivo.html",
+      "src": null
     },
     {
       "id": "channel-104",
       "number": "104",
-      "name": "Assistindo Sony Movies",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlvVNvA9xkaJssacSJ4G9lPoD_iR7NQoR30kArHG_OYg&s=10",
-      "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-sony-movies-online-24-horas-ao-vivo_e3971a87b.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974733/CI--aU9i9QRSiZH04fA1Ug/sony-movies/live.m3u8"
+      "name": "Assistindo SexPlay",
+      "logo": "https://www.claro.com.br/files/104379/262x209/10f1714686/img-card-360-sexy-play-logo.jpg?sq=75",
+      "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_sexplay-ao-vivo.html",
+      "src": null
     },
     {
       "id": "channel-105",
       "number": "105",
-      "name": "Assistindo Terra Viva",
-      "logo": "https://redeflixapi.my/assets/channel-logos/2fcfec9bc861905c3e36f83d.png",
-      "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_terra_viva-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974734/LyzL-0a5oNsgxJfJ_mZ4Qw/terra-viva/live.m3u8"
+      "name": "Assistindo Sony Movies",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlvVNvA9xkaJssacSJ4G9lPoD_iR7NQoR30kArHG_OYg&s=10",
+      "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-sony-movies-online-24-horas-ao-vivo_e3971a87b.html",
+      "src": null
     },
     {
       "id": "channel-106",
       "number": "106",
-      "name": "Assistindo Tooncast",
-      "logo": "https://redeflixapi.my/assets/channel-logos/720742894609a5b38c43f380.webp",
-      "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_tooncast-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974737/aIG1T5TbYH-fKgDjnIh94w/tooncast/live.m3u8"
+      "name": "Assistindo Terra Viva",
+      "logo": "https://redeflixapi.my/assets/channel-logos/2fcfec9bc861905c3e36f83d.png",
+      "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_terra_viva-ao-vivo.html",
+      "src": null
     },
     {
       "id": "channel-107",
       "number": "107",
-      "name": "Assistindo TV Brasil",
-      "logo": "https://redeflixapi.my/assets/channel-logos/814ea41ea6ea0d51c6b65174.webp",
-      "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_tv_brasil-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974738/axVKvp0EJNkbNlbR1C664g/tv-brasil/live.m3u8"
+      "name": "Assistindo Tooncast",
+      "logo": "https://redeflixapi.my/assets/channel-logos/720742894609a5b38c43f380.webp",
+      "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_tooncast-ao-vivo.html",
+      "src": null
     },
     {
       "id": "channel-108",
       "number": "108",
-      "name": "Assistindo TV Evangelizar",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpeAEG1W20h4jWAXmLPqOzdeqf-IvLWLrVKwcowQd7bg&s=10",
-      "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-tv-evangelizar-online-24-horas-ao-vivo_748857630.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974739/Je0-WhjqW8FxMc2NIGFljA/tv-evangelizar/live.m3u8"
+      "name": "Assistindo TV Brasil",
+      "logo": "https://redeflixapi.my/assets/channel-logos/814ea41ea6ea0d51c6b65174.webp",
+      "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_tv_brasil-ao-vivo.html",
+      "src": null
     },
     {
       "id": "channel-109",
       "number": "109",
-      "name": "Assistindo TV Gazeta",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa9KZqdpRGh5PN6icMY_WGEbaxZj1FtY6Lr88FZy58mP9LSjDf7n19g5wr&s=10",
-      "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_tv_gazeta-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974740/VO7O1d0BnUyzFMF3DVfEWw/tv-gazeta/live.m3u8"
+      "name": "Assistindo TV Evangelizar",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpeAEG1W20h4jWAXmLPqOzdeqf-IvLWLrVKwcowQd7bg&s=10",
+      "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-tv-evangelizar-online-24-horas-ao-vivo_748857630.html",
+      "src": null
     },
     {
       "id": "channel-110",
       "number": "110",
-      "name": "Assistindo TV Justiça",
-      "logo": "https://redeflixapi.my/assets/channel-logos/72b8d123b88c56b89a381996.png",
-      "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_tv_justica-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974743/t-UCoGdgVU0nMNluzB8Z3w/tv-justica/live.m3u8"
+      "name": "Assistindo TV Gazeta",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa9KZqdpRGh5PN6icMY_WGEbaxZj1FtY6Lr88FZy58mP9LSjDf7n19g5wr&s=10",
+      "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_tv_gazeta-ao-vivo.html",
+      "src": null
     },
     {
       "id": "channel-111",
       "number": "111",
-      "name": "Assistindo TV NOVO TEMPO",
-      "logo": "https://redeflixapi.my/assets/channel-logos/fe8400c01036418aac39f30b.png",
-      "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_tv_novo_tempo-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974744/L4sOl9rkjchy4HhRryoamA/tv-novo-tempo/live.m3u8"
+      "name": "Assistindo TV Justiça",
+      "logo": "https://redeflixapi.my/assets/channel-logos/72b8d123b88c56b89a381996.png",
+      "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_tv_justica-ao-vivo.html",
+      "src": null
     },
     {
       "id": "channel-112",
       "number": "112",
+      "name": "Assistindo TV NOVO TEMPO",
+      "logo": "https://redeflixapi.my/assets/channel-logos/fe8400c01036418aac39f30b.png",
+      "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_tv_novo_tempo-ao-vivo.html",
+      "src": null
+    },
+    {
+      "id": "channel-113",
+      "number": "113",
       "name": "Assistindo TV Ratimbum",
       "logo": "https://redeflixapi.my/assets/channel-logos/5492ef8a6ce63137adf92ac1.jpg",
       "page_url": "https://www.redecanais.bi/canais-de-tv/assistir-rf_tv_ratimbum-ao-vivo.html",
-      "src": "https://hls.redecanaisby.cv:8443/live/1796974745/QSRnaWhHnP-_Sp0NUMM8qw/tv-ratimbum/live.m3u8"
+      "src": null
     }
   ]
 }
